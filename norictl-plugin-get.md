@@ -23,4 +23,4 @@ Get downloads the plugin, along with its dependencies. It then installs the plug
 
 ## Extended description
 
-Shows list of plugins on remote Nori node.
+Get downloads the plugin, along with its dependencies. It then installs the plugin, like [`norictl plugin install`](norictl-plugin-install).
