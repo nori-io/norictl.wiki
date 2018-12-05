@@ -1,5 +1,3 @@
-# norictl plugin ls
-
 ## Description
 
 Shows list of plugins on remote Nori node.
