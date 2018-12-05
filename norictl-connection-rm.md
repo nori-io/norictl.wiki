@@ -1,5 +1,3 @@
-# norictl connection rm
-
 ## Description
 
 Remove connection configuration.
