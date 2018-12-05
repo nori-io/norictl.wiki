@@ -21,3 +21,5 @@ Manage remote Nori node configuration.
 | [norictl](norictl) | The base command for Nori CTL |
 
 ## Extended description
+
+Manage remote Nori node configuration.
