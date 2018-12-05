@@ -1,5 +1,3 @@
-# norictl connection ls
-
 ## Description
 
 Shows list of configured connections to remote Nori nodes.
