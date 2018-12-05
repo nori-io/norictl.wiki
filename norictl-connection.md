@@ -1,5 +1,3 @@
-# norictl connection
-
 ## Description
 
 Manage connections to remote Nori nodes.
