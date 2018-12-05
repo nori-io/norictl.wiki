@@ -10,7 +10,14 @@ Manage plugins on remote Nori node.
 
 | Command | Description |
 |---|---|
+| [norictl plugin get](norictl-plugin-get) | Download plugin from repository to remote Nori node |
+| [norictl plugin install](norictl-plugin-install) | Install plugin |
 | [norictl plugin ls](norictl-plugin-ls) | List plugins |
+| [norictl plugin meta](norictl-plugin-meta) | Show plugin meta information |
+| [norictl plugin start](norictl-plugin-start) | Start plugin execution |
+| [norictl plugin stop](norictl-plugin-stop) | Stop plugin execution |
+| [norictl plugin uninstall](norictl-plugin-uninstall) | Uninstall plugin |
+| [norictl plugin upload](norictl-plugin-upload) | Upload plugin from local machine to remote Nori node |
 
 ## Parent command
 
