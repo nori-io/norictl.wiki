@@ -1,5 +1,3 @@
-# norictl plugin
-
 ## Description
 
 Manage plugins on remote Nori node.
