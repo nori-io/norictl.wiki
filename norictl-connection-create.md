@@ -1,5 +1,3 @@
-# norictl connection create
-
 ## Description
 
 Create new connection to remote Nori node.
