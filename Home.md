@@ -1,3 +1,3 @@
 # NoriCTL 
 
-(norictl commands documentation)[norictl]
+[norictl commands documentation](norictl)
