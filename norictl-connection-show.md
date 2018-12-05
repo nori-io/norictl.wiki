@@ -1,5 +1,3 @@
-# norictl connection show
-
 ## Description
 
 Shows detailed information about specific connection.
