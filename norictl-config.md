@@ -1,5 +1,3 @@
-# norictl config
-
 ## Description
 
 Manage remote Nori node configuration.
