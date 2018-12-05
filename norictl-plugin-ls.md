@@ -11,7 +11,7 @@ Shows list of plugins on remote Nori node.
 | Name, shorthand | Default | Description |
 |---|---|---|
 | --all , -a | |  Show all plugins |
-| --error , -e | |  Show plugins with any errors |
+| --error , -e | |  Show plugins with errors |
 | --installed , -i | |  Show installed plugins |
 | --running , -r | |  Show running plugins |
 
