@@ -1,5 +1,3 @@
-# norictl
-
 ## Description 
 
 Base command for the Nori CLI
