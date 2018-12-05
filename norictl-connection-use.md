@@ -1,5 +1,3 @@
-# norictl connection use
-
 ## Description
 
 Define a connection to use.
