@@ -1,5 +1,3 @@
-# norictl connection test
-
 ## Description
 
 Make connection to remote Nori node to verify connection configuration.
