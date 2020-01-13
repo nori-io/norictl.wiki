@@ -10,7 +10,7 @@ Upload the plugin from local machine. It then installs the plugin, like [`norict
 
 | Name, shorthand | Default | Description |
 |---|---|---|
-| --file , -f | | Stop after downloading the plugin, do not install it |
+| --file , -f | | Specify path to plugin|
 
 
 ## Parent command
