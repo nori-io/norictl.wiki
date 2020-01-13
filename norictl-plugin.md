@@ -14,6 +14,7 @@ Manage plugins on remote Nori node.
 | [norictl plugin install](norictl-plugin-install) | Install plugin |
 | [norictl plugin ls](norictl-plugin-ls) | List plugins |
 | [norictl plugin meta](norictl-plugin-meta) | Show plugin meta information |
+| [norictl plugin pull](norictl-plugin-pull) | Pull plugin from plugins' hub |
 | [norictl plugin start](norictl-plugin-start) | Start plugin execution |
 | [norictl plugin stop](norictl-plugin-stop) | Stop plugin execution |
 | [norictl plugin uninstall](norictl-plugin-uninstall) | Uninstall plugin |
