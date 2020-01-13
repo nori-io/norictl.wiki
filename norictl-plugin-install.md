@@ -11,6 +11,7 @@ Install downloaded plugin.
 | Name, shorthand | Default | Description |
 |---|---|---|
 | --verbose , -v | |  Verbose progress and debug output |
+|--deps, -d||Install plugin with dependencies|
 
 ## Parent command
 
