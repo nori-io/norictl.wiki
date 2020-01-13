@@ -12,6 +12,7 @@ Install downloaded plugin.
 |---|---|---|
 | --verbose , -v | |  Verbose progress and debug output |
 |--deps, -d||Install plugin with dependencies|
+|--all, -a||Install all installable plugins|
 
 ## Parent command
 
