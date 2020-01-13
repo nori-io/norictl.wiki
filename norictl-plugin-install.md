@@ -1,6 +1,6 @@
 ## Description
 
-Install downloaded plugin.
+Install downloaded plugin or plugins.
 
 ## Usage 
 
@@ -23,4 +23,4 @@ Install downloaded plugin.
 
 ## Extended description
 
-Install downloaded plugin.
+Install downloaded plugin or plugins.
