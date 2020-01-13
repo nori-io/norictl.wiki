@@ -1,6 +1,6 @@
 ## Description
 
-Uninstall plugin.
+Uninstall plugin or plugins.
 
 ## Usage 
 
@@ -23,4 +23,4 @@ Uninstall plugin.
 
 ## Extended description
 
-Uninstall plugin.
+Uninstall plugin or plugins.
