@@ -11,7 +11,7 @@ Show plugin meta data.
 | Name, shorthand | Default | Description |
 |---|---|---|
 | --deps , -d | |  Show only plugin dependencies |
-| --deps-status | |  Show plugin dependencies with dependent plugin status (downloaded, installed, not found etc) |
+| --deps-status | |  Show plugin dependencies with dependent plugin status (downloaded, installed, not found etc, with errors, running, installable,inactive) | 
 
 ## Parent command
 
