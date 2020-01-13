@@ -1,10 +1,10 @@
 ## Description
 
-Stop plugins' execution.
+Stop plugin's or plugins' execution.
 
 ## Usage 
 
-`norictl plugin start [PLUGIN_ID] [OPTIONS]`
+`norictl plugin stop [PLUGIN_ID] [OPTIONS]`
 
 ## Options
 
@@ -22,4 +22,4 @@ Stop plugins' execution.
 
 ## Extended description
 
-Stop plugins' execution.
+Stop plugin's or plugins' execution.
