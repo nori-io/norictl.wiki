@@ -1,6 +1,6 @@
 ## Description
 
-Start plugins.
+Start one plugin or all plugins.
 
 ## Usage 
 
@@ -22,4 +22,4 @@ Start plugins.
 
 ## Extended description
 
-Start plugins.
+Start one plugin or all plugins.
