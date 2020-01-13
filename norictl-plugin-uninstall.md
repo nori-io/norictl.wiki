@@ -4,7 +4,7 @@ Uninstall plugin.
 
 ## Usage 
 
-`norictl plugin install [PLUGIN_ID] [OPTIONS]`
+`norictl plugin uninstall [PLUGIN_ID] [OPTIONS]`
 
 ## Options
 
