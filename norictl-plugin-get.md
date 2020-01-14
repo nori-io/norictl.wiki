@@ -11,7 +11,6 @@ Get downloads the plugin, along with its dependencies. It then installs the plug
 | Name, shorthand | Default | Description |
 |---|---|---|
 | --download , -d | | Stop after downloading the plugin, do not install it |
-| --update , -u | | Use the network to update plugin and plugin dependencies |
 | --verbose , -v | |  Verbose progress and debug output |
 
 ## Parent command
