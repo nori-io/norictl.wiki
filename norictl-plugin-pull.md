@@ -1,6 +1,6 @@
 ## Description
 
-Pull downloads the plugin, with or without it's dependencies. It then installs the plugin, like [`norictl plugin install`](norictl-plugin-install).
+Pull downloads the plugin, with or without it's dependencies. 
 
 ## Usage 
 
@@ -22,4 +22,4 @@ Pull downloads the plugin, with or without it's dependencies. It then installs t
 ## Extended description
 
 
-Pull downloads the plugin, with or without it's dependencies. It then installs the plugin, like [`norictl plugin install`](norictl-plugin-install).
+Pull downloads the plugin, with or without it's dependencies. 
