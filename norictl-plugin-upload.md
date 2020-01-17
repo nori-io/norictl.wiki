@@ -1,6 +1,6 @@
 ## Description
 
-Upload the plugin from local machine. It then installs the plugin, like [`norictl plugin install`](norictl-plugin-install).
+Upload the plugin from local machine. 
 
 ## Usage 
 
@@ -22,4 +22,4 @@ Upload the plugin from local machine. It then installs the plugin, like [`norict
 
 ## Extended description
 
-Get downloads the plugin, along with its dependencies. It then installs the plugin, like [`norictl plugin install`](norictl-plugin-install).
+Get downloads the plugin, along with its dependencies. 
