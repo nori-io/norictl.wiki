@@ -22,4 +22,5 @@ Upload the plugin from local machine.
 
 ## Extended description
 
-Get downloads the plugin, along with its dependencies. 
+Upload the plugin from local machine.
+
