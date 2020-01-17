@@ -11,7 +11,7 @@ Uninstall plugin or plugins.
 | Name, shorthand | Default | Description |
 |---|---|---|
 |--all||Uninstall all installed plugins|
-|--dependent||uninstall plugin and depend plugins|
+|--dependent||Uninstall plugin and depend plugins|
 
 
 ## Parent command
