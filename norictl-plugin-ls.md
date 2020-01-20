@@ -10,7 +10,7 @@ Shows list of plugins on remote Nori node.
 
 | Name, shorthand | Default | Description |
 |---|---|---|
-| --all , -a | |  Show all plugins |
+| --all | |  Show all plugins |
 | --error , -e | |  Show plugins with errors |
 |--inactive||Show plugins that are not running|
 |--installable||Show plugins that need to install|
