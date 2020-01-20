@@ -10,7 +10,6 @@ Get downloads the plugin, along with its dependencies. It then installs the plug
 
 | Name, shorthand | Default | Description |
 |---|---|---|
-| --download , -d | | Stop after downloading the plugin, do not install it |
 | --verbose , -v | |  Verbose progress and debug output |
 
 ## Parent command
