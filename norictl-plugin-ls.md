@@ -12,10 +12,10 @@ Shows list of plugins on remote Nori node.
 |---|---|---|
 | --all , -a | |  Show all plugins |
 | --error , -e | |  Show plugins with errors |
+|--inactive||Show plugins that are not running|
+|--installable||Show plugins that need to install|
 | --installed , -i | |  Show installed plugins |
 | --running , -r | |  Show running plugins |
-|--installable||Show plugins that need to install|
-|--inactive||Show plugins that are not running|
 
 ## Parent command
 
