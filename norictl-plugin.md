@@ -12,6 +12,7 @@ Manage plugins on remote Nori node.
 |---|---|
 | [norictl plugin get](norictl-plugin-get) | Get plugin from repository to remote Nori node |
 | [norictl plugin install](norictl-plugin-install) | Install plugin |
+| [norictl plugin interface](norictl-plugin-interface)|List of plugins, implement specify interface|
 | [norictl plugin ls](norictl-plugin-ls) | List plugins |
 | [norictl plugin meta](norictl-plugin-meta) | Show plugin meta information |
 | [norictl plugin pull](norictl-plugin-pull) | Pull plugin from plugins' hub |
