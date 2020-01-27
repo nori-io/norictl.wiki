@@ -10,7 +10,11 @@ Manage remote Nori node configuration.
 
 | Command | Description |
 |---|---|
-| [norictl config show](norictl-config-show) | Show remote Node config |
+| [norictl config get](norictl-config-get) | Get plugin's config |
+| [norictl config set](norictl-config-set) | Set plugin's config |
+| [norictl config upload](norictl-config-upload) | Get config from file or files |
+
+
 
 ## Parent command
 
