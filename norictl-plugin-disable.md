@@ -5,6 +5,13 @@ Disable plugin.
 ## Usage 
 
 `norictl plugin disable [PLUGIN_ID]`
+
+## Options
+
+| Name, shorthand | Default | Description |
+|---|---|---|
+
+
 ## Parent command
 
 | Command | Description |
