@@ -1,6 +1,6 @@
 ## Description
 
-Pull downloads the plugin, with or without it's dependencies. 
+Pull downloads the plugin from plugin hub. 
 
 ## Usage 
 
@@ -15,4 +15,4 @@ Pull downloads the plugin, with or without it's dependencies.
 ## Extended description
 
 
-Pull downloads the plugin, with or without it's dependencies. 
+Pull downloads the plugin from plugin hub. 
