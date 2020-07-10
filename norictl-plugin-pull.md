@@ -5,13 +5,6 @@ Pull downloads the plugin, with or without it's dependencies.
 ## Usage 
 
 `norictl plugin pull [PLUGIN_ID] [OPTIONS]`
-
-## Options
-
-| Name, shorthand | Default | Description |
-|---|---|---|
-| --deps , -d | |  Download plugin with it's dependencies |
-
 ## Parent command
 
 | Command | Description |
