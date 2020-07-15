@@ -7,7 +7,7 @@ Upload the plugin from local machine.
 `norictl plugin upload [OPTIONS]`
 
 ## Options
-No options
+No options.
 
 ## Parent command
 
