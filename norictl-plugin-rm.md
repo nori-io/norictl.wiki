@@ -8,7 +8,7 @@ Remove plugin from local machine.
 
 ## Options
 
-No options
+No options.
 
 ## Parent command
 
