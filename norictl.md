@@ -2,6 +2,14 @@
 
 Base command for the Nori CLI
 
+
+## Persistent Options
+
+| Name, shorthand | Default | Description |
+|---|---|---|
+| --verbose , -v | |  Verbose progress and debug output |
+
+
 ## Child Commands
 
 | Command | Description |
