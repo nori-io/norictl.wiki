@@ -4,7 +4,7 @@ Upload the plugin from local machine.
 
 ## Usage 
 
-`norictl plugin upload [OPTIONS]`
+`norictl plugin upload [PATH]`
 
 ## Options
 No options.
