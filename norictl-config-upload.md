@@ -6,6 +6,7 @@ Upload shows config file from specify path.
 `norictl config upload [PATH]`
 
 ## Options
+No options.
 
 | Name, shorthand | Default | Description |
 |---|---|---|
