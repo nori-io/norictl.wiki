@@ -10,8 +10,8 @@ Uninstall plugin or plugins.
 
 | Name, shorthand | Default | Description |
 |---|---|---|
-|--all||Uninstall all installed plugins|
-|--dependent||Uninstall plugin and depend plugins|
+|--all, -a||Uninstall all installed plugins|
+|--dependent, -d||Uninstall plugin and depend plugins|
 
 
 ## Parent command
