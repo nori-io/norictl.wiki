@@ -7,9 +7,7 @@ Shows list of plugins that implement specify interface.
 `norictl plugin interface [InterfaceName]`
 
 ## Options
-
-| Name, shorthand | Default | Description |
-|---|---|---|
+No options.
 
 
 ## Parent command
