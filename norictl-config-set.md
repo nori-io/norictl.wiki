@@ -6,9 +6,7 @@ Set sets key's value for specify plugin's config.
 `norictl config set [PLUGIN_ID] [KEY] [VALUE]`
 
 ## Options
-
-| Name, shorthand | Default | Description |
-|---|---|---|
+No options.
 
 ## Parent command
 
