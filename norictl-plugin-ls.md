@@ -14,7 +14,7 @@ Shows list of plugins on remote Nori node.
 |--installable||Show plugins that need to install|
 | --installed , -i | |  Show installed plugins |
 | --running , -r | |  Show running plugins |
-|--stopped||Show plugins that are not running|
+|--stopped, -s ||Show plugins that are not running|
 
 
 ## Parent command
