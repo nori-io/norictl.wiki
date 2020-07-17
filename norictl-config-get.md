@@ -6,9 +6,7 @@ Get shows specify plugin's config.
 `norictl config get [PLUGIN_ID]`
 
 ## Options
-
-| Name, shorthand | Default | Description |
-|---|---|---|
+No options.
 
 ## Parent command
 
