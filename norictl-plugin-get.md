@@ -4,13 +4,10 @@ Get downloads the plugin, along with its dependencies. It then installs the plug
 
 ## Usage 
 
-`norictl plugin get [PLUGIN_ID] [OPTIONS]`
+`norictl plugin get [PLUGIN_ID]`
 
 ## Options
-
-| Name, shorthand | Default | Description |
-|---|---|---|
-| --verbose , -v | |  Verbose progress and debug output |
+No options.
 
 ## Parent command
 
