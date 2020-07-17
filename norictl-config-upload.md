@@ -8,9 +8,6 @@ Upload shows config file from specify path.
 ## Options
 No options.
 
-| Name, shorthand | Default | Description |
-|---|---|---|
-
 ## Parent command
 
 | Command | Description |
