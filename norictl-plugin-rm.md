@@ -4,7 +4,7 @@ Remove plugin from local machine.
 
 ## Usage 
 
-`norictl plugin rm [PLUGIN_ID] [OPTIONS]`
+`norictl plugin rm [PLUGIN_ID]`
 
 ## Options
 
