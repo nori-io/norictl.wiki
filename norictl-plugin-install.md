@@ -10,7 +10,6 @@ Install downloaded plugin or plugins.
 
 | Name, shorthand | Default | Description |
 |---|---|---|
-| --verbose , -v | |  Verbose progress and debug output |
 |--all||Install all installable plugins|
 
 ## Parent command
