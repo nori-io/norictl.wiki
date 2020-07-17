@@ -4,7 +4,11 @@ Pull downloads the plugin from plugin hub.
 
 ## Usage 
 
-`norictl plugin pull [PLUGIN_ID] [OPTIONS]`
+`norictl plugin pull [PLUGIN_ID]`
+
+## Options
+No options.
+
 ## Parent command
 
 | Command | Description |
