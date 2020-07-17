@@ -3,7 +3,7 @@
 Base command for the Nori CLI
 
 
-## Persistent Options
+## Options
 
 | Name, shorthand | Default | Description |
 |---|---|---|
