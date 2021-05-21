@@ -1,6 +1,6 @@
 ## Description
 
-Stop plugin's or plugins' execution.
+Stop plugin's execution.
 
 ## Usage 
 
@@ -10,8 +10,6 @@ Stop plugin's or plugins' execution.
 
 | Name, shorthand | Default | Description |
 |---|---|---|
-| --all , -a | |  Stop all plugins |
-
 
 ## Parent command
 
@@ -22,4 +20,4 @@ Stop plugin's or plugins' execution.
 
 ## Extended description
 
-Stop plugin's or plugins' execution.
+Stop plugin's execution.
