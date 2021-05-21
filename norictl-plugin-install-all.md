@@ -10,7 +10,6 @@ Install all downloaded plugins.
 
 | Name, shorthand | Default | Description |
 |---|---|---|
-|--all||Install all installable plugins|
 
 ## Parent command
 
