@@ -1,10 +1,10 @@
 ## Description
 
-Install downloaded plugin or plugins.
+Install all downloaded plugins.
 
 ## Usage 
 
-`norictl plugin install [PLUGIN_ID] [OPTIONS]`
+`norictl plugin install-all [OPTIONS]`
 
 ## Options
 
@@ -21,4 +21,4 @@ Install downloaded plugin or plugins.
 
 ## Extended description
 
-Install downloaded plugin or plugins.
+Install all downloaded plugins.
