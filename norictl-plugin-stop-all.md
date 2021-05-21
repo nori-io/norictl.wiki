@@ -1,6 +1,6 @@
 ## Description
 
-Stop plugins' execution.
+Stop all plugins' execution.
 
 ## Usage 
 
@@ -21,4 +21,4 @@ Stop plugins' execution.
 
 ## Extended description
 
-Stop plugins' execution.
+Stop all plugins' execution.
