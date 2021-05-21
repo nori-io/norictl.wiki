@@ -21,8 +21,11 @@ Manage plugins on remote Nori node.
 | [norictl plugin pull](norictl-plugin-pull) | Pull plugin from plugins' hub |
 | [norictl plugin rm](norictl-plugin-rm) | Remove plugin from local machine's physical disk |
 | [norictl plugin start](norictl-plugin-start) | Start plugin execution |
+| [norictl plugin start-all](norictl-plugin-start-all) | Start all plugins execution |
 | [norictl plugin stop](norictl-plugin-stop) | Stop plugin execution |
+| [norictl plugin stop-all](norictl-plugin-stop-all) | Stop plugin execution |
 | [norictl plugin uninstall](norictl-plugin-uninstall) | Uninstall plugin |
+| [norictl plugin uninstall-all](norictl-plugin-uninstall-all) | Uninstall plugin |
 | [norictl plugin upload](norictl-plugin-upload) | Upload plugin from local machine to remote Nori node |
 
 ## Parent command
