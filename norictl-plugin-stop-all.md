@@ -1,16 +1,15 @@
 ## Description
 
-Stop plugin's or plugins' execution.
+Stop plugins' execution.
 
 ## Usage 
 
-`norictl plugin stop [PLUGIN_ID] [OPTIONS]`
+`norictl plugin stop-all [OPTIONS]`
 
 ## Options
 
 | Name, shorthand | Default | Description |
 |---|---|---|
-| --all , -a | |  Stop all plugins |
 
 
 ## Parent command
@@ -22,4 +21,4 @@ Stop plugin's or plugins' execution.
 
 ## Extended description
 
-Stop plugin's or plugins' execution.
+Stop plugins' execution.
