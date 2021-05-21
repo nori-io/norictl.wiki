@@ -1,6 +1,6 @@
 ## Description
 
-Uninstall plugin or plugins.
+Uninstall one plugin.
 
 ## Usage 
 
@@ -10,7 +10,6 @@ Uninstall plugin or plugins.
 
 | Name, shorthand | Default | Description |
 |---|---|---|
-|--all, -a||Uninstall all installed plugins|
 |--dependent, -d||Uninstall plugin and depend plugins|
 
 
@@ -23,4 +22,4 @@ Uninstall plugin or plugins.
 
 ## Extended description
 
-Uninstall plugin or plugins.
+Uninstall one plugin.
