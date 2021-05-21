@@ -1,6 +1,6 @@
 ## Description
 
-Start one plugin or all plugins.
+Start one plugin.
 
 ## Usage 
 
@@ -10,7 +10,6 @@ Start one plugin or all plugins.
 
 | Name, shorthand | Default | Description |
 |---|---|---|
-| --all , -a | |  Start all plugins |
 
 
 ## Parent command
@@ -22,4 +21,4 @@ Start one plugin or all plugins.
 
 ## Extended description
 
-Start one plugin or all plugins.
+Start one plugin.
