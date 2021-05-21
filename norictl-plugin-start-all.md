@@ -1,16 +1,15 @@
 ## Description
 
-Start one plugin or all plugins.
+Start all plugins.
 
 ## Usage 
 
-`norictl plugin start [PLUGIN_ID] [OPTIONS]`
+`norictl plugin start-all [OPTIONS]`
 
 ## Options
 
 | Name, shorthand | Default | Description |
 |---|---|---|
-| --all , -a | |  Start all plugins |
 
 
 ## Parent command
@@ -22,4 +21,4 @@ Start one plugin or all plugins.
 
 ## Extended description
 
-Start one plugin or all plugins.
+Start all plugins.
