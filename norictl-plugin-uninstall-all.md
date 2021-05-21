@@ -1,16 +1,15 @@
 ## Description
 
-Uninstall plugin or plugins.
+Uninstall all plugins.
 
 ## Usage 
 
-`norictl plugin uninstall [PLUGIN_ID] [OPTIONS]`
+`norictl plugin uninstall-all [OPTIONS]`
 
 ## Options
 
 | Name, shorthand | Default | Description |
 |---|---|---|
-|--all, -a||Uninstall all installed plugins|
 |--dependent, -d||Uninstall plugin and depend plugins|
 
 
@@ -23,4 +22,4 @@ Uninstall plugin or plugins.
 
 ## Extended description
 
-Uninstall plugin or plugins.
+Uninstall all plugins.
